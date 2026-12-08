@@ -1,7 +1,20 @@
 {
   "user": "zkx1234567",
-  "synced": "2026-12-08T07:07:22.658Z",
+  "synced": "2026-12-08T07:15:30.826Z",
   "repos": [
+    {
+      "name": "zkx1234567.github.io",
+      "description": "光影晶格 · Light & Lattice — personal blog: posts, open-source repos and Wallpaper Engine workshop works",
+      "url": "https://github.com/zkx1234567/zkx1234567.github.io",
+      "homepage": "https://zkx1234567.github.io/",
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "created": "2026-12-08T07:14:53Z",
+      "updated": "2026-12-08T07:15:00Z",
+      "pinned": false
+    },
     {
       "name": "semi-solid-state-lab",
       "description": "格物 SolidLab — bilingual interactive solid-state physics lab: crystals, phonons, electrons, magnetism, superconductivity, explained with live animations and equations (sister of FabPath / DeviceLab / BandLab)",
