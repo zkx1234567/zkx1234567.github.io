@@ -1,4 +1,4 @@
-# 光影晶格 · Light & Lattice
+# zkx's personal blog
 
 个人博客：文章 + GitHub 开源仓库 + Steam 创意工坊作品。纯静态、零依赖，可直接部署到 GitHub Pages。
 
