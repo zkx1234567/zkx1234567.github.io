@@ -1,0 +1,101 @@
+{
+  "user": "zkx1234567",
+  "synced": "2026-12-08T07:07:22.658Z",
+  "repos": [
+    {
+      "name": "semi-solid-state-lab",
+      "description": "格物 SolidLab — bilingual interactive solid-state physics lab: crystals, phonons, electrons, magnetism, superconductivity, explained with live animations and equations (sister of FabPath / DeviceLab / BandLab)",
+      "url": "https://github.com/zkx1234567/semi-solid-state-lab",
+      "homepage": "https://zkx1234567.github.io/semi-solid-state-lab/",
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "bilingual",
+        "condensed-matter",
+        "education",
+        "physics-simulation",
+        "solid-state-physics"
+      ],
+      "created": "2026-12-05T06:58:10Z",
+      "updated": "2026-12-05T09:11:02Z",
+      "pinned": true
+    },
+    {
+      "name": "semi-physics-lab",
+      "description": "能带 BandLab — interactive semiconductor physics teaching lab (79 topics, zh/en, offline)",
+      "url": "https://github.com/zkx1234567/semi-physics-lab",
+      "homepage": "https://zkx1234567.github.io/semi-physics-lab/",
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "created": "2026-12-05T01:10:41Z",
+      "updated": "2026-12-05T01:10:52Z",
+      "pinned": true
+    },
+    {
+      "name": "semi-device-lab",
+      "description": "芯理 DeviceLab — bilingual interactive semiconductor device physics lab: devices, effects and equations explained with live animations (sister project of FabPath semi-process-lab)",
+      "url": "https://github.com/zkx1234567/semi-device-lab",
+      "homepage": "https://zkx1234567.github.io/semi-device-lab/",
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "bilingual",
+        "device-physics",
+        "education",
+        "physics-simulation",
+        "semiconductor"
+      ],
+      "created": "2026-12-03T14:28:29Z",
+      "updated": "2026-12-04T03:16:57Z",
+      "pinned": true
+    },
+    {
+      "name": "semi-process-lab",
+      "description": "FabPath 芯路 — bilingual interactive semiconductor process lab: 88 processes with animations, pros/cons, and a process-chain builder with rule checking",
+      "url": "https://github.com/zkx1234567/semi-process-lab",
+      "homepage": "https://zkx1234567.github.io/semi-process-lab/",
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "bilingual",
+        "education",
+        "process-simulation",
+        "semiconductor"
+      ],
+      "created": "2026-12-03T13:02:35Z",
+      "updated": "2026-12-03T14:40:21Z",
+      "pinned": true
+    },
+    {
+      "name": "longitudinal-field-review",
+      "description": "纵向光场飞秒激光纳米加工机理综述与矢量衍射核查（Li, Allegre & Li 2022）",
+      "url": "https://github.com/zkx1234567/longitudinal-field-review",
+      "homepage": "https://zkx1234567.github.io/longitudinal-field-review/",
+      "language": "HTML",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "created": "2026-12-03T01:31:59Z",
+      "updated": "2026-12-03T11:42:39Z",
+      "pinned": false
+    },
+    {
+      "name": "desktop-pets",
+      "description": "Clawd & Codex offline desktop pets for Windows",
+      "url": "https://github.com/zkx1234567/desktop-pets",
+      "homepage": "",
+      "language": "Python",
+      "stars": 2,
+      "forks": 0,
+      "topics": [],
+      "created": "2026-12-03T03:55:45Z",
+      "updated": "2026-12-03T03:56:18Z",
+      "pinned": true
+    }
+  ]
+}

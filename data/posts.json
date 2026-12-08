@@ -1,0 +1,57 @@
+[
+  {
+    "slug": "fan-work-ethics",
+    "title": "做同人动态壁纸时，我给自己划的几条线",
+    "date": "2026-12-06",
+    "tags": [
+      "同人创作",
+      "Wallpaper Engine",
+      "版权"
+    ],
+    "summary": "做过赛车、足球和科幻题材的非商业同人壁纸，聊聊致敬、署名与边界感。"
+  },
+  {
+    "slug": "working-with-three-agents",
+    "title": "同时和三个 AI 代理干活是什么体验",
+    "date": "2026-12-01",
+    "tags": [
+      "AI协作",
+      "工作流",
+      "效率"
+    ],
+    "summary": "把动画工程、物理校验和文字分给 Claude、Codex 与 Antigravity 的协作体验。"
+  },
+  {
+    "slug": "building-semiconductor-labs",
+    "title": "写完四个半导体教学站后，留下的几条心得",
+    "date": "2026-11-24",
+    "tags": [
+      "半导体",
+      "交互教学",
+      "开源"
+    ],
+    "summary": "复盘四个半导体与固体物理开源教学站的共同坚持：动画配公式、中英双语，以及完全离线可用。"
+  },
+  {
+    "slug": "popup-parallax-wallpaper",
+    "title": "立体书式 2.5D 壁纸是怎么拼出来的",
+    "date": "2026-11-17",
+    "tags": [
+      "Wallpaper Engine",
+      "2.5D视差",
+      "动态壁纸"
+    ],
+    "summary": "聊聊原画分层、近景锚定与流动层的配合，以及什么时候该切到实时 3D 或混合渲染。"
+  },
+  {
+    "slug": "hello-world",
+    "title": "博客开张：给晶格与桌面留个公共草稿本",
+    "date": "2026-11-10",
+    "tags": [
+      "随笔",
+      "博客",
+      "开源"
+    ],
+    "summary": "解释为什么在已有 GitHub 和 Steam 创意工坊之后，还要多开一个地方慢慢写字。"
+  }
+]

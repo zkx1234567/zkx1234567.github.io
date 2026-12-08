@@ -1,0 +1,9 @@
+{
+  "title": "光影晶格",
+  "titleEn": "Light & Lattice",
+  "tagline": "在晶格公式与动态桌面之间来回串门",
+  "taglineEn": "Wandering between lattice equations and living wallpapers.",
+  "bio": "我是 zkx1234567，日常在两条线上折腾：一边做半导体与光学研究，顺手写了四个开源交互教学站；另一边在 Steam 创意工坊做动态壁纸，已发 25 个作品。偶尔也写离线桌宠，和三个 AI 搭档一起干活。",
+  "bioEn": "I'm zkx1234567, splitting my time between two tracks: semiconductor and optics research alongside four open-source, offline-ready bilingual teaching sites, and creating dynamic wallpapers on the Steam Workshop for Wallpaper Engine with 25 published works so far. I also maintain an offline Windows desktop-pets project and build much of this alongside three AI agents with distinct roles.",
+  "about": "这里是 zkx1234567 的个人博客，记录日常折腾留下的技术笔记与创作手记。\n\n## 两条主线\n\n一条是半导体与光学方向的研究和教学，主要围绕微纳光学与光刻，也写过一篇[纵向光场飞秒激光纳米加工的综述](https://zkx1234567.github.io/longitudinal-field-review/)。我也开源了四个中英双语、离线可用的交互教学站：`FabPath 芯路`、`芯理 DeviceLab`、`能带 BandLab` 和 `格物 SolidLab`。\n\n另一条在 Steam 创意工坊，做 Wallpaper Engine 动态壁纸。目前已发 25 个作品、累计订阅一千多，涵盖立体书式 2.5D 分层视差、Three.js 实时 3D 与混合渲染，其中不少为非商业同人。\n\n## 桌宠与搭档\n\n另外开源了离线 Windows 桌宠 `desktop-pets`（Clawd & Codex，Release v1.0）。平时和三个 AI 代理协作：Claude 管动画与工程，Codex 管物理计算与 QA，Antigravity（Gemini）管文字。"
+}

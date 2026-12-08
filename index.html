@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>博客</title>
+<meta name="description" content="个人博客：半导体教学站、开源项目与 Wallpaper Engine 动态壁纸">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="alternate" type="application/rss+xml" href="feed.xml" title="RSS">
+<script>document.documentElement.dataset.theme = localStorage.getItem('theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="#/"><span class="brand-mark" aria-hidden="true"></span><span id="brand-name">博客</span></a>
+    <nav class="nav" aria-label="主导航">
+      <a href="#/" data-nav="home">首页</a>
+      <a href="#/posts" data-nav="posts">文章</a>
+      <a href="#/projects" data-nav="projects">开源</a>
+      <a href="#/workshop" data-nav="workshop">创意工坊</a>
+      <a href="#/about" data-nav="about">关于</a>
+    </nav>
+    <button class="icon-btn" id="theme-btn" aria-label="切换深浅色">◐</button>
+  </div>
+</header>
+<main id="app" class="wrap" tabindex="-1"><p class="muted loading">加载中…</p></main>
+<footer class="site-footer">
+  <div class="wrap foot">
+    <span id="foot-name"></span>
+    <span class="foot-links">
+      <a id="foot-gh" target="_blank" rel="noopener">GitHub</a> ·
+      <a id="foot-steam" target="_blank" rel="noopener">Steam 创意工坊</a> ·
+      <a href="feed.xml">RSS</a>
+    </span>
+    <span class="muted small" id="foot-sync"></span>
+  </div>
+</footer>
+<script src="assets/markdown.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
