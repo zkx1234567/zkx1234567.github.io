@@ -1,7 +1,20 @@
 {
   "user": "zkx1234567",
-  "synced": "2026-12-10T16:42:58.182Z",
+  "synced": "2026-12-11T17:56:22.028Z",
   "repos": [
+    {
+      "name": "clawd-stickers",
+      "description": "Clawd pixel sticker pack (WeChat GIF + Telegram WEBM) — fan art",
+      "url": "https://github.com/zkx1234567/clawd-stickers",
+      "homepage": "",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "created": "2026-12-11T13:24:33Z",
+      "updated": "2026-12-11T13:27:07Z",
+      "pinned": false
+    },
     {
       "name": "zkx1234567.github.io",
       "description": "zkx's personal blog — posts, open-source repos and Wallpaper Engine workshop works",
@@ -12,7 +25,7 @@
       "forks": 0,
       "topics": [],
       "created": "2026-12-08T07:14:53Z",
-      "updated": "2026-12-09T14:37:27Z",
+      "updated": "2026-12-10T16:43:00Z",
       "pinned": false
     },
     {
