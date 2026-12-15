@@ -1,7 +1,20 @@
 {
   "user": "zkx1234567",
-  "synced": "2026-12-13T15:50:32.625Z",
+  "synced": "2026-12-15T21:30:10.359Z",
   "repos": [
+    {
+      "name": "desktop-work-hud",
+      "description": "桌面办公仪表盘 Desktop Work HUD · Wallpaper Engine 壁纸 + 本机数据服务：Office 文档预览、邮件、日程、AI Agent（Claude Code / Codex / Antigravity）进度 | Office docs, mail, calendar & AI agent progress on your desktop",
+      "url": "https://github.com/zkx1234567/desktop-work-hud",
+      "homepage": "",
+      "language": "JavaScript",
+      "stars": 1,
+      "forks": 0,
+      "topics": [],
+      "created": "2026-12-14T10:06:36Z",
+      "updated": "2026-12-14T12:05:03Z",
+      "pinned": false
+    },
     {
       "name": "clawd-stickers",
       "description": "Clawd pixel sticker pack (WeChat GIF + Telegram WEBM) — fan art",
@@ -25,7 +38,7 @@
       "forks": 0,
       "topics": [],
       "created": "2026-12-08T07:14:53Z",
-      "updated": "2026-12-12T16:46:36Z",
+      "updated": "2026-12-13T15:50:34Z",
       "pinned": false
     },
     {
