@@ -1,7 +1,58 @@
 {
   "user": "zkx1234567",
-  "synced": "2026-12-27T08:35:27.777Z",
+  "synced": "2026-12-28T09:37:41.130Z",
   "repos": [
+    {
+      "name": "semi-solid-state-lab",
+      "description": "格物 SolidLab — bilingual interactive solid-state physics lab: crystals, phonons, electrons, magnetism, superconductivity, explained with live animations and equations (sister of FabPath / DeviceLab / BandLab)",
+      "url": "https://github.com/zkx1234567/semi-solid-state-lab",
+      "homepage": "https://zkx1234567.github.io/semi-solid-state-lab/",
+      "language": "JavaScript",
+      "stars": 1,
+      "forks": 0,
+      "topics": [
+        "bilingual",
+        "condensed-matter",
+        "education",
+        "physics-simulation",
+        "solid-state-physics"
+      ],
+      "created": "2026-12-05T06:58:10Z",
+      "updated": "2026-12-05T09:11:02Z",
+      "pinned": true
+    },
+    {
+      "name": "semi-physics-lab",
+      "description": "能带 BandLab — interactive semiconductor physics teaching lab (79 topics, zh/en, offline)",
+      "url": "https://github.com/zkx1234567/semi-physics-lab",
+      "homepage": "https://zkx1234567.github.io/semi-physics-lab/",
+      "language": "JavaScript",
+      "stars": 1,
+      "forks": 0,
+      "topics": [],
+      "created": "2026-12-05T01:10:41Z",
+      "updated": "2026-12-05T01:10:52Z",
+      "pinned": true
+    },
+    {
+      "name": "semi-device-lab",
+      "description": "芯理 DeviceLab — bilingual interactive semiconductor device physics lab: devices, effects and equations explained with live animations (sister project of FabPath semi-process-lab)",
+      "url": "https://github.com/zkx1234567/semi-device-lab",
+      "homepage": "https://zkx1234567.github.io/semi-device-lab/",
+      "language": "JavaScript",
+      "stars": 1,
+      "forks": 0,
+      "topics": [
+        "bilingual",
+        "device-physics",
+        "education",
+        "physics-simulation",
+        "semiconductor"
+      ],
+      "created": "2026-12-03T14:28:29Z",
+      "updated": "2026-12-04T03:16:57Z",
+      "pinned": true
+    },
     {
       "name": "desktop-work-hud",
       "description": "桌面办公仪表盘 Desktop Work HUD · Wallpaper Engine 壁纸 + 本机数据服务：Office 文档预览、邮件、日程、AI Agent（Claude Code / Codex / Antigravity）进度 | Office docs, mail, calendar & AI agent progress on your desktop",
@@ -38,59 +89,8 @@
       "forks": 0,
       "topics": [],
       "created": "2026-12-08T07:14:53Z",
-      "updated": "2026-12-26T08:28:51Z",
+      "updated": "2026-12-27T08:35:29Z",
       "pinned": false
-    },
-    {
-      "name": "semi-solid-state-lab",
-      "description": "格物 SolidLab — bilingual interactive solid-state physics lab: crystals, phonons, electrons, magnetism, superconductivity, explained with live animations and equations (sister of FabPath / DeviceLab / BandLab)",
-      "url": "https://github.com/zkx1234567/semi-solid-state-lab",
-      "homepage": "https://zkx1234567.github.io/semi-solid-state-lab/",
-      "language": "JavaScript",
-      "stars": 0,
-      "forks": 0,
-      "topics": [
-        "bilingual",
-        "condensed-matter",
-        "education",
-        "physics-simulation",
-        "solid-state-physics"
-      ],
-      "created": "2026-12-05T06:58:10Z",
-      "updated": "2026-12-05T09:11:02Z",
-      "pinned": true
-    },
-    {
-      "name": "semi-physics-lab",
-      "description": "能带 BandLab — interactive semiconductor physics teaching lab (79 topics, zh/en, offline)",
-      "url": "https://github.com/zkx1234567/semi-physics-lab",
-      "homepage": "https://zkx1234567.github.io/semi-physics-lab/",
-      "language": "JavaScript",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "created": "2026-12-05T01:10:41Z",
-      "updated": "2026-12-05T01:10:52Z",
-      "pinned": true
-    },
-    {
-      "name": "semi-device-lab",
-      "description": "芯理 DeviceLab — bilingual interactive semiconductor device physics lab: devices, effects and equations explained with live animations (sister project of FabPath semi-process-lab)",
-      "url": "https://github.com/zkx1234567/semi-device-lab",
-      "homepage": "https://zkx1234567.github.io/semi-device-lab/",
-      "language": "JavaScript",
-      "stars": 0,
-      "forks": 0,
-      "topics": [
-        "bilingual",
-        "device-physics",
-        "education",
-        "physics-simulation",
-        "semiconductor"
-      ],
-      "created": "2026-12-03T14:28:29Z",
-      "updated": "2026-12-04T03:16:57Z",
-      "pinned": true
     },
     {
       "name": "semi-process-lab",
